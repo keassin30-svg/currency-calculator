@@ -1,7 +1,7 @@
 {
   "source_name": "Bank of Russia historical official daily exchange rates",
   "source_url": "https://www.cbr.ru/eng/currency_base/daily/",
-  "updated_at_utc": "2026-12-09T03:50:01+00:00",
+  "updated_at_utc": "2026-12-10T04:04:54+00:00",
   "records": [
     {
       "date": "2026-10-06",
@@ -415,6 +415,15 @@
         "EUR": 91.0482,
         "GBP": 108.8891,
         "CNY": 12.4939
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "rub_per_unit": {
+        "USD": 82.7961,
+        "EUR": 89.8007,
+        "GBP": 107.7343,
+        "CNY": 12.3507
       }
     }
   ]
