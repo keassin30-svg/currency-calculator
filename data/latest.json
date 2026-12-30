@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-26",
-  "updated_at_utc": "2026-12-28T10:02:56+00:00",
+  "date": "2026-12-30",
+  "updated_at_utc": "2026-12-30T09:39:36+00:00",
   "source_name": "Bank of Russia official daily exchange rates",
   "source_url": "https://www.cbr.ru/eng/currency_base/daily/",
   "source_api": "https://www.cbr.ru/scripts/XML_daily_eng.asp",
   "quote_method": "Official daily rates of CNY, GBP, USD and EUR against RUB; all other pairs are cross-rates derived from the same-day RUB rates.",
   "rub_per_unit": {
-    "GBP": 104.3211,
-    "USD": 81.904,
-    "EUR": 87.5963,
-    "CNY": 12.2364,
+    "GBP": 105.0144,
+    "USD": 82.081,
+    "EUR": 87.6379,
+    "CNY": 12.2955,
     "RUB": 1.0
   },
   "rates": {
     "CNY": {
-      "rub": 12.2364,
-      "gbp": 0.11729554232077691,
-      "usd": 0.14939929673764407,
-      "eur": 0.1396908316903796
+      "rub": 12.2955,
+      "gbp": 0.11708394277356249,
+      "usd": 0.149797151594157,
+      "eur": 0.1402988889510132
     },
     "RUB": {
-      "cny": 0.08172338269425648,
-      "gbp": 0.009585788493411207,
-      "usd": 0.01220941590154327,
-      "eur": 0.011416007297111865
+      "cny": 0.08133056809401813,
+      "gbp": 0.009522503580461347,
+      "usd": 0.012183087438018542,
+      "eur": 0.011410588341345469
     },
     "GBP": {
-      "cny": 8.5254731783858,
-      "rub": 104.3211,
-      "usd": 1.2736996972064858,
-      "eur": 1.1909304388427366
+      "cny": 8.540880810052457,
+      "rub": 105.0144,
+      "usd": 1.2793996174510542,
+      "eur": 1.1982760883133894
     },
     "USD": {
-      "cny": 6.693471936190383,
-      "rub": 81.904,
-      "gbp": 0.7851144207643516,
-      "eur": 0.9350166616626501
+      "cny": 6.675694359725103,
+      "rub": 82.081,
+      "gbp": 0.7816166163878479,
+      "eur": 0.9365925016459774
     },
     "EUR": {
-      "cny": 7.158665947500899,
-      "rub": 87.5963,
-      "gbp": 0.8396796046053963,
-      "usd": 1.0694996581363547
+      "cny": 7.1276401935667515,
+      "rub": 87.6379,
+      "gbp": 0.8345322165341135,
+      "usd": 1.0677001985843253
     }
   },
   "cfets_reference": {
-    "date": "2026-12-28",
-    "timestamp": "2026-12-28 9:15",
+    "date": "2026-12-30",
+    "timestamp": "2026-12-30 9:15",
     "source_name": "China Foreign Exchange Trade System (CFETS), authorized by the People's Bank of China",
     "source_url": "https://www.chinamoney.com.cn/english/bmkcpr/",
     "pairs": {
-      "USD/CNY": 6.7017,
-      "EUR/CNY": 7.1628,
-      "GBP/CNY": 8.5586,
-      "CNY/RUB": 12.259
+      "USD/CNY": 6.6998,
+      "EUR/CNY": 7.1115,
+      "GBP/CNY": 8.5187,
+      "CNY/RUB": 12.2824
     }
   },
   "notes": [
